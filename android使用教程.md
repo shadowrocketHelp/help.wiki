@@ -5,3 +5,22 @@
 
 ![](https://github.com/shadowrocketHelp/help/blob/master/android0.jpg) ![](https://github.com/shadowrocketHelp/help/blob/master/android1.jpg)  ![](https://github.com/shadowrocketHelp/help/blob/master/android2.jpg)
 ![](https://github.com/shadowrocketHelp/help/blob/master/android3.jpg) ![](https://github.com/shadowrocketHelp/help/blob/master/android4.jpg)  ![](https://github.com/shadowrocketHelp/help/blob/master/android5.jpg)
+
+--------------------------------
+## 常见问题：
+### 1问：为什么必须要设置路由 仅代理中国大陆无法访问的地址？
+
+1答：打个比方 
+`baidu.com` 中国大陆地址
+`google.com` 中国大陆无法访问的地址
+假如你默认开启全局，你就算访问`baidu.com`也要经过SS代理绕一圈，比你直接在大陆访问更慢！而且消耗更多流量！
+所以我们只针对中国大陆无法访问的地址 才使用SS。
+
+### 2问：延迟很高怎么办？
+
+2答：软件显示的ms延迟只做参考，由于内核原因，经过多次测试，一般实际延迟为你测试10次延迟的最低值！
+不同运营商 移动 联通 电信 4G/WIFI网络 显示的也有差异，因此只做参考。
+
+### 3问：登录提示`loveusipad@gmail.com`账号被锁怎么办？
+
+3答：点击`邮件解锁`，然后等待邮件解锁即可，若十分着急，请自己发一封邮件到`loveusipad@gmail.com`里面说明情况。
