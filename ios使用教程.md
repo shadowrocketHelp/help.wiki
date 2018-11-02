@@ -1,6 +1,6 @@
 ### 美区 apple id 账号：`loveusipad@gmail.com`
 
-### 美区 apple id 密码：
+### 美区 apple id 密码：`AAaa1122`
 
 --------------------------------
  【1】打开ios设备的`appstore`软件，<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios1.jpg" width="5%" height="50%" />
