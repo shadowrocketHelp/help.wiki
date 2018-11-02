@@ -7,7 +7,7 @@
 
 
 --------------------------------
- 【2】右上角个人中心`退出账号`，准备登录最方所给的`美区 apple id 账号`。
+ 【2】右上角个人中心`退出账号`，准备登录最上方所给的`美区 apple id 账号`。
 
 <img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios2.jpg" width="45%" height="50%" />
 
