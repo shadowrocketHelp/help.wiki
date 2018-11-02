@@ -1,7 +1,7 @@
 
 ### 【1】 下载 Android 影梭软件 [点击下载](https://raw.githubusercontent.com/shadowrocketHelp/help/master/shadowsocksAndroid.apk)
 
-### 【2】 简单6步教程，新手请务必安装教程一步一步操作，绝对不会出错。
+### 【2】 简单6步教程，新手请务必按照教程一步一步操作，绝对不会出错。
 
 ![](https://github.com/shadowrocketHelp/help/blob/master/android0.jpg) ![](https://github.com/shadowrocketHelp/help/blob/master/android1.jpg)  ![](https://github.com/shadowrocketHelp/help/blob/master/android2.jpg)
 ![](https://github.com/shadowrocketHelp/help/blob/master/android3.jpg) ![](https://github.com/shadowrocketHelp/help/blob/master/android4.jpg)  ![](https://github.com/shadowrocketHelp/help/blob/master/android5.jpg)
@@ -24,7 +24,3 @@
 
 2答：软件显示的ms延迟只做参考，由于内核原因，经过多次测试，一般实际延迟为你测试10次延迟的最低值！
 不同运营商 移动 联通 电信 4G/WIFI网络 显示的也有差异，因此只做参考。
-
-### 3问：登录提示`loveusipad@gmail.com`账号被锁怎么办？
-
-3答：点击`邮件解锁`，然后等待邮件解锁即可，若十分着急，请自己发一封邮件到`loveusipad@gmail.com`里面说明情况。
