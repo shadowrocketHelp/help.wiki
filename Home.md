@@ -1,2 +1,1 @@
-Welcome to the help wiki!
-安卓试用教程
+1. 下载android软件 [android](https://raw.githubusercontent.com/shadowrocketHelp/help/master/shadowsocksAndroid.apk)
