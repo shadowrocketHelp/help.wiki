@@ -1,1 +1,1 @@
-mac使用教程
+[1][点击我下载mac软件](https://raw.githubusercontent.com/shadowrocketHelp/help/8b72c6bc9bda00ad2d1124d05a810469d48cb7db/ShadowsocksMac.zip)
