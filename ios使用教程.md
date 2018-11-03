@@ -9,18 +9,18 @@
 --------------------------------
  【2】右上角个人中心`退出账号`，准备登录最上方所给的`美区 apple id 账号`。
 
-<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios2.jpg" width="45%" height="50%" />
+<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios2.jpg" width="55%" height="50%" />
 
 --------------------------------
  【3】`登录`最上方所给的`美区 apple id 账号`。
 
-<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios3.jpg"  width="45%" height="50%"/>
+<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios3.jpg"  width="55%" height="50%"/>
 
 --------------------------------
 
  【4】登录成功后，appstore商店会自动切换到美国，界面相应显示英文，此时搜索`shadowrocket`，点击`下载`即可。
 
-<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios4.jpg"  width="45%" height="50%"/>
+<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios4.jpg"  width="55%" height="50%"/>
 
 --------------------------------
  【5】下载安装完毕过后，`务必 退出刚刚登录的账号！`否则可能导致自己icloud被锁（被锁的人都是去 设置 里面登录的，通过appstore软件，右上角个人中心登录不会出现该情况，这一点希望大家注意）
@@ -28,12 +28,12 @@
 --------------------------------
  【6】打开软件，首页`左上角扫一扫`，扫描节点二维码。
 
-<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios5.jpg"  width="45%" height="50%"/>
+<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios5.jpg"  width="55%" height="50%"/>
 
 --------------------------------
  【7】添加完节点后，`点开开关`即可。
 
-<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios6.png"  width="45%" height="50%"/>
+<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios6.png"  width="55%" height="50%"/>
 
 --------------------------------
 ## 常见问题：
