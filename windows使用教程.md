@@ -5,3 +5,6 @@
 按照如图所示操作6个步骤
 
 <img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/windows1.png" width="60%" height="50%" />
+
+### 常见问题，若提示.net过低
+则需要下载软件，重新打开运行。
