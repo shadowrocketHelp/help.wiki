@@ -1,4 +1,4 @@
-## SS节点使用教程
+## SS节点使用教程，很简单，仔细看。
 
 【1】[Android安卓使用教程点我](https://github.com/shadowrocketHelp/help/wiki/android%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
