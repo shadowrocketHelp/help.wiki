@@ -11,7 +11,7 @@ MAC使用SS教程
 
 ----
 
-【3】更新`PAC`
+【3】点击服务器，进去选择刚刚的服务器，然后更新`PAC`
 
 <img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/mac3.png" width="30%" height="50%" />
 
