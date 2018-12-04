@@ -13,3 +13,9 @@
 【1】[苹果商店appstore账号分享](https://github.com/shadowrocketHelp/help/wiki/%E5%9B%BD%E5%A4%96-appstore-id-%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB)
 
 【2】[市面上的所有节点延迟说明，若觉得你的延迟不正确请务必点这里](https://github.com/shadowrocketHelp/help/wiki/%E8%8A%82%E7%82%B9%E5%BB%B6%E8%BF%9F%E8%AF%B4%E6%98%8E)
+
+## 广告
+
+【1】[支付宝微信个人收款自动监听发货](https://github.com/wxinpay/wxinpay)
+
+【2】[短信轰炸机免费测试](http://www.wxinpay.com)
