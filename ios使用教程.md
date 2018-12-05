@@ -3,7 +3,7 @@
 ### 美区 apple id 密码：`AAaa1122`（2018-11-02 16：00更新）
 
 --------------------------------
- 【1】打开ios设备的`appstore`软件，<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios1.jpg" width="5%" height="50%" />
+ 【1】打开ios设备的`App Store`软件，<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios1.jpg" width="5%" height="50%" /> （记得是打开`App Store`软件，不是去打开`设置`软件）
 
 
 --------------------------------
