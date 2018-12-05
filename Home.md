@@ -16,6 +16,4 @@
 
 ## 广告也精明
 
-【1】[支付宝微信个人收款自动监听发货](https://github.com/wxinpay/wxinpay)
-
-【2】[短信轰炸机免费测试](http://www.wxinpay.com)
+【1】[广告位招商](https://github.com/shadowrocketHelp/help/wiki)
