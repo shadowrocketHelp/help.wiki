@@ -1,6 +1,9 @@
 ### 美区 apple id 账号：`loveusipad@gmail.com`
 
 ### 美区 apple id 密码：`AAaa1122`（2018-11-02 16：00更新）
+#### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
+#### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
+#### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
 
 --------------------------------
  【1】打开ios设备的`App Store`软件，<img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios1.jpg" width="5%" height="50%" /> （记得是打开`App Store`软件，不是去打开`设置`软件）
