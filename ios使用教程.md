@@ -1,4 +1,4 @@
-### 美区 apple id 账号：`loveusipad@gmail.com`
+### 美区 apple id 账号：`wxinpay@gmail.com`
 
 ### 美区 apple id 密码：`EEee1122`
 #### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
