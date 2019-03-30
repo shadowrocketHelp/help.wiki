@@ -6,6 +6,6 @@
 
 美区 apple id 账号：`wxinpay@gmail.com`
 
-美区 apple id 密码：`RRrr1122`
+美区 apple id 密码：`BBbb1100`
 
 可以下载shadowrocket小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
