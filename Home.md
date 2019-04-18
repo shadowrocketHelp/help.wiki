@@ -34,3 +34,5 @@
 加密方法：aes-256-cfb
 
 [二维码图片点我](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTAwMDE)
+
+<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTAwMDE" width="55%" height="50%" />
