@@ -21,3 +21,16 @@
 ## 广告也精明
 
 【1】[广告位招商](https://github.com/shadowrocketHelp/help/wiki)
+
+
+## 不定期免费ss节点分享（最新更新2019-04-18
+
+服务器：jpwr.myvnc.com
+
+远程端口：10001
+
+密码：wrvpn
+
+加密方法：aes-256-cfb
+
+[二维码图片点我](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTAwMDE)
