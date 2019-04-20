@@ -33,6 +33,6 @@
 
 加密方法：aes-256-cfb
 
-[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTAwMDE)
+[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6MTIzM3dxQGpwd3IubXl2bmMuY29tOjEwMDAx)
 
-<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTAwMDE" width="30%" height="30%" />
+<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6MTIzM3dxQGpwd3IubXl2bmMuY29tOjEwMDAx" width="30%" height="30%" />
