@@ -23,13 +23,13 @@
 【1】[广告位招商](https://github.com/shadowrocketHelp/help/wiki)
 
 
-## 不定期免费ss节点分享（最新更新2019-04-18
+## 不定期免费ss节点分享（最新更新2019-04-21
 
 服务器：jpwr.myvnc.com
 
 远程端口：10001
 
-密码：wrvpn
+密码：123wq
 
 加密方法：aes-256-cfb
 
