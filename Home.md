@@ -20,7 +20,7 @@
 
 ## 广告也精明
 
-【1】[广告位招商](https://github.com/shadowrocketHelp/help/wiki)
+【1】[推荐机场](https://wrvpn.com)
 
 
 ## 不定期免费ss节点分享（最新更新2019-04-21
