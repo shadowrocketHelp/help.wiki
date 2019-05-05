@@ -23,16 +23,16 @@
 【1】[推荐注册购买节点购买点我](https://wrvpn.com)
 
 
-## 广告商不定期免费ss节点分享（最新更新2019-05-01
+## 广告商不定期免费ss节点分享（最新更新2019-05-05
 
 服务器：jpwr.myvnc.com
 
-远程端口：11231
+远程端口：12388
 
-密码：wrvpn
+密码：wrvpn.com
 
 加密方法：aes-256-cfb
 
-[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTEyMzE)
+[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG4uY29tQGpwd3IubXl2bmMuY29tOjEyMzg4)
 
-<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTEyMzE" width="30%" height="30%" />
+<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG4uY29tQGpwd3IubXl2bmMuY29tOjEyMzg4" width="30%" height="30%" />
