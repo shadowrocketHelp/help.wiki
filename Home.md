@@ -27,12 +27,12 @@
 
 服务器：jpwr.myvnc.com
 
-远程端口：19001
+远程端口：17900
 
-密码：abcdef
+密码：wrvpn
 
 加密方法：aes-256-cfb
 
-[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6YWJjZGVmQGpwd3IubXl2bmMuY29tOjE5MDAx#WRVPN.COM)
+[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTc5MDA#WRVPN.COM)
 
-<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6YWJjZGVmQGpwd3IubXl2bmMuY29tOjE5MDAx#WRVPN.COM" width="30%" height="30%" />
+<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6d3J2cG5AanB3ci5teXZuYy5jb206MTc5MDA#WRVPN.COM" width="30%" height="30%" />
