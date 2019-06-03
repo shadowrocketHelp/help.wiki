@@ -6,7 +6,7 @@
 
 美区 apple id 账号：`loveusipad@gmail.com`
 
-美区 apple id 密码：`Help3388`
+美区 apple id 密码：`Help8848`
 
 可以下载shadowrocket小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
 
