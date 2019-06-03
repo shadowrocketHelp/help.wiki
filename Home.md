@@ -23,16 +23,5 @@
 【1】[推荐注册购买节点购买点我](https://wrvpn.com)
 
 
-## 广告商不定期免费ss节点分享（最新更新2019-05
 
-服务器：jpwr.myvnc.com
 
-远程端口：18848
-
-密码：8848
-
-加密方法：aes-256-cfb
-
-[↓节点二维码图片如下↓](http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6ODg0OEBqcHdyLm15dm5jLmNvbToxODg0OA#WRVPN.COM)
-
-<img src="http://qr.topscan.com/api.php?text=ss://YWVzLTI1Ni1jZmI6ODg0OEBqcHdyLm15dm5jLmNvbToxODg0OA#WRVPN.COM" width="30%" height="30%" />
