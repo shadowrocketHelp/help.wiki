@@ -12,4 +12,4 @@
 
 ## 广告也精明
 
-【1】[推荐节点服务商](https://wrvpn.com)
+【1】[推荐节点服务商](https://sbvpn.xyz)
