@@ -6,7 +6,7 @@
 
 美区 apple id 账号：`shareapid@gmail.com`
 
-美区 apple id 密码：`Share1100`
+美区 apple id 密码：`Share2200`
 
 可以下载shadowrocket小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
 
