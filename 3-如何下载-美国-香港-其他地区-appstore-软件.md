@@ -12,7 +12,7 @@
 
 --------------------------------
  【3】`登录`[这个链接地址](https://github.com/shadowrocketHelp/help/wiki/国外-appstore-id-账号分享)分享的给的`美区 apple id 账号`。
-
+<a href="http://www.w3school.com.cn/" target="_blank">Visit W3School!</a>
 <img src="https://raw.githubusercontent.com/shadowrocketHelp/help/master/ios3.jpg"  width="30%"/>
 
 --------------------------------
