@@ -1,3 +1,5 @@
+## 你们想要的SSR订阅教程，也出来了 [SSR节点订阅教程](https://github.com/shadowrocketHelp/help/wiki/1.0-SSR%E8%8A%82%E7%82%B9%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B%5B%E9%9B%86%E5%90%88%5D)
+
 ## SS节点使用教程，很简单，仔细看。
 
 【1】[Android安卓使用教程点我](https://github.com/shadowrocketHelp/help/wiki/android%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
