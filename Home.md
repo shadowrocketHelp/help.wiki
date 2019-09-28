@@ -24,7 +24,7 @@
 
 【1】[推荐注册购买节点购买点我](https://sbvpn.xyz)
 
-【2】广告联系kefujsw谷歌邮箱
+【2】广告联系kefujsw某歌邮箱
 
 
 
