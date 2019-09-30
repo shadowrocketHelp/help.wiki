@@ -1,4 +1,6 @@
 
+## 再三强调 请关闭360等其他杀毒安全软件。
+
 ### 【1】 下载 shadowsocks-windows 软件 [点击下载](https://raw.githubusercontent.com/shadowrocketHelp/help/master/ShadowsocksWindows.zip)
 --------------------------------
 ### 【2】解压zip文件，打开exe文件，在电脑右下角 右键 小飞机
