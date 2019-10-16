@@ -8,7 +8,7 @@
 美区 apple id 账号：`love.usipad@gmail.com`
 
 
-美区 apple id 密码：`Share1100`
+美区 apple id 密码：`Share2200`
 
 [也许重要的事情说三遍了你还是要登录icloud或者用完不退出账号，那么后果自负！](#)
 
