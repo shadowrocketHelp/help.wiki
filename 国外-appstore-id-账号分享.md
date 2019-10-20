@@ -5,14 +5,14 @@
 国外 appstore id 账号分享，美国苹果账号分享，美国苹果账户注册，日本苹果账户分享
 
 
-美区 apple id 账号：`love.usipad@gmail.com`
+美区 apple id 账号：`idmyinfo@gmail.com`(没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
 
 
-美区 apple id 密码：`Share2200`
+美区 apple id 密码：`IDmy1100`(没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
 
 [也许重要的事情说三遍了你还是要登录icloud或者用完不退出账号，那么后果自负！](#)
 
-可以下载shadowrocket小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
+可以下载`Potatso Lite`/`shadowrocket`小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
 
 ## 广告也精明
 
