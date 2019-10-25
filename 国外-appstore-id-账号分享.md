@@ -8,7 +8,7 @@
 美区 apple id 账号：`idmyinfo@gmail.com`(没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
 
 
-美区 apple id 密码：`IDmy1100`(没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
+美区 apple id 密码：`Idmy1100`(没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
 
 [也许重要的事情说三遍了你还是要登录icloud或者用完不退出账号，那么后果自负！](#)
 
