@@ -1,6 +1,6 @@
 ### 美区 apple id 账号：`idmyinfo@gmail.com`
 
-### 美区 apple id 密码：`IDmy1100`
+### 美区 apple id 密码：`Share2200`
 
 (没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
 
