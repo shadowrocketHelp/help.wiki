@@ -1,6 +1,6 @@
-### 美区 apple id 账号：`idmyinfo@gmail.com`
+### 美区 apple id 账号：[点我查看](https://github.com/shadowrocketHelp/help/wiki/%E5%9B%BD%E5%A4%96-appstore-id-%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB)
 
-### 美区 apple id 密码：`Share2200`
+### 美区 apple id 密码：[点我查看](https://github.com/shadowrocketHelp/help/wiki/%E5%9B%BD%E5%A4%96-appstore-id-%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB)
 
 (没有购买小火箭，请下载[Potatso Lite](#)这个红色软件，和小火箭一样用法)
 
