@@ -8,7 +8,7 @@
 美区 apple id 账号：`kefujsw@gmail.com`(必须在蓝色 AppStore软件里面登录使用)
 
 
-美区 apple id 密码：`Share2200 `(如果去设置里面登录使用，你的手机会变砖!)
+美区 apple id 密码：`Share5500 `(如果去设置里面登录使用，你的手机会变砖!)
 
 备用1 apple id 账号密码：`shareid1101@gmail.com` `Share1100`(只能下载Potatso Lite 和小火箭一样的用法）
 
