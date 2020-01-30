@@ -5,14 +5,12 @@
 国外 appstore id 账号分享，美国苹果账号分享，美国苹果账户注册，日本苹果账户分享
 
 
-美区 apple id 账号：`shareid1103@gmail.com`(必须在蓝色 AppStore软件里面登录使用)
+美区 apple id 账号：`iad37545@icloud.com`(必须在蓝色 AppStore软件里面登录使用)
 
 
-美区 apple id 密码：`Share3300 `(如果去设置里面登录使用，你的手机会变砖!)
+美区 apple id 密码：`Aa112211 `(如果去设置里面登录使用，你的手机会变砖!)
 
-备用1 apple id 账号密码：`shareid1101@gmail.com` `Share3300`(如果去设置里面登录使用，你的手机会变砖!)
-
-备用2 apple id 账号密码：`shareid1102@gmail.com` `Share3300`(如果去设置里面登录使用，你的手机会变砖!)
+(只可以下载`Potatso Lite`和小火箭一样的用法)
 
 
 [也许重要的事情说三遍了你还是要登录icloud或者用完不退出账号，那么后果自负！](#)
