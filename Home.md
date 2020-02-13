@@ -20,7 +20,7 @@
 
 ## 广告也精明
 
-【1】[推荐注册购买节点购买点我](https://sbvpn.xyz)
+【1】[推荐注册购买节点购买点我](https://www.ins66.com/register?aff=6fnRCzyg)
 
 【2】广告联系kefujsw某歌邮箱
 
