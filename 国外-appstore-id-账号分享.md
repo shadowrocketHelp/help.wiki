@@ -19,5 +19,5 @@
 
 可以下载`Potatso Lite`/`shadowrocket`小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
 
-## [推荐节点服务商] [推荐注册购买节点购买点我](https://www.ins66.com/register?aff=6fnRCzyg)
+## [推荐节点服务商] [推荐注册购买节点购买点我](https://www.ins66.com)
 
