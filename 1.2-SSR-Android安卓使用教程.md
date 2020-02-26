@@ -1,4 +1,4 @@
-#### 【1】下载安卓软件 [请点击我下载](https://ins66.com/downxyz/ssrAndroid.apk)
+#### 【1】下载安卓软件 [请点击我下载](https://help.333300.xyz/downxyz/ssrAndroid.apk)
 
 
 * ⚠️订阅地址（url）[点我注册购买获取](https://www.ins66.com)
