@@ -10,7 +10,7 @@
 美区 apple id 账号：`fb7eff19@icloud.com`(必须在蓝色 AppStore软件里面登录使用)
 
 
-美区 apple id 密码：`Aa112211`(如果去设置里面登录使用，你的手机会变砖!)
+美区 apple id 密码：`Share1100`(如果去设置里面登录使用，你的手机会变砖!)
 
 ---
 
