@@ -5,18 +5,21 @@
 国外 appstore id 账号分享，美国苹果账号分享，美国苹果账户注册，日本苹果账户分享
 
 ---
-2020-03-01更新（用完请退出账号！）
+2020-03-10更新（用完请退出账号！）
 
-美区 apple id 账号：`ge4a0152@icloud.com`(必须在蓝色 AppStore软件里面登录使用)
+【1】美区 apple id 账号：`nebea061@icloud.com`(此账号没买`shadowrocket`)
+
+【1】美区 apple id 密码：`Aa112211`(用完麻烦退出)
+
+【2】美区 apple id 账号：`if580123@icloud.com`(必须在蓝色 AppStore软件里面登录使用,已购小火箭)
+
+【2】美区 apple id 密码：`Aa12211`(如果去设置里面登录使用，你的手机会变砖!)
 
 
-美区 apple id 密码：`Share1100`(如果去设置里面登录使用，你的手机会变砖!)
+【3】香港 apple id 账号：`cr113348@icloud.com`(此账号没买`shadowrocket`)
 
 
-香港 apple id 账号：`cr113348@icloud.com`(此账号没买`shadowrocket`)
-
-
-香港 apple id 密码：`Aa12211`(用完麻烦退出)
+【3】香港 apple id 密码：`Aa12211`(用完麻烦退出)
 
 ---
 
