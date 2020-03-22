@@ -7,7 +7,7 @@
 ---
 2020-03-18更新（用完请退出账号！）
 
-【1】美区 apple id 账号：`v1c3daff@icloud.com`(此账号没买`shadowrocket`)
+【1】美区 apple id 账号：`vlvthd@163.com`(此账号没买`shadowrocket`)
 
 【1】美区 apple id 密码：`Aa112211`(用完麻烦退出)
 
@@ -19,7 +19,7 @@
 
 [推荐SSR节点服务商-注册免费试用](https://www.ins66.com)
 
-【3】香港 apple id 账号：`w88d03b5@icloud.com`(此账号没买`shadowrocket`)
+【3】香港 apple id 账号：`f6b35a08@icloud.com`(此账号没买`shadowrocket`)
 
 
 【3】香港 apple id 密码：`Aa12211`(用完麻烦退出)
