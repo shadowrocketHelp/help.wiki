@@ -5,9 +5,9 @@
 国外 appstore id 账号分享，美国苹果账号分享，美国苹果账户注册，日本苹果账户分享
 
 ---
-2020-03-27更新（用完请退出账号！）
+2020-04-02更新（用完请退出账号！）
 
-【1】美区 apple id 账号：`tetryy@163.com`(此账号没买`shadowrocket`)
+【1】美区 apple id 账号：`sljn755@163.com`(此账号没买`shadowrocket`)
 
 【1】美区 apple id 密码：`Aa112211`(用完麻烦退出)
 
@@ -19,7 +19,7 @@
 
 [推荐SSR节点服务商-注册免费试用](https://www.ins66.com)
 
-【3】香港 apple id 账号：`hl862785@icloud.com`(此账号没买`shadowrocket`)
+【3】香港 apple id 账号：`jac40818@icloud.com`(此账号没买`shadowrocket`)
 
 
 【3】香港 apple id 密码：`Aa12211`(用完麻烦退出)
