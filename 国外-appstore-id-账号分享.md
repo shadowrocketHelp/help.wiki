@@ -7,9 +7,9 @@
 ---
 2020-04-02更新（用完请退出账号！）
 
-【1】美区 apple id 账号：`gqgx24@163.com`(此账号没买`shadowrocket`)
+【1】美区 apple id 账号：`fgqx07@163.com`(此账号没买`shadowrocket`)
 
-【1】美区 apple id 密码：`Aa112211`(用完麻烦退出)
+【1】美区 apple id 密码：`Dd229966`(用完麻烦退出)
 
 [推荐低价全新美区ID/shadowrocket购买](https://fk.333300.xyz)
 
@@ -19,10 +19,10 @@
 
 [推荐SSR节点服务商-注册免费试用](https://www.ins66.com)
 
-【3】香港 apple id 账号：`dhmm10@163.com`(此账号没买`shadowrocket`)
+【3】香港 apple id 账号：`kkcf90@163.com`(此账号没买`shadowrocket`)
 
 
-【3】香港 apple id 密码：`Aa12211`(用完麻烦退出)
+【3】香港 apple id 密码：`Dd229966`(用完麻烦退出)
 
 ---
 
