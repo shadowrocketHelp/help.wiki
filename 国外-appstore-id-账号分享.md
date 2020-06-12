@@ -17,7 +17,7 @@
 
 【2】美区 apple id 密码：`Aa12211`(如果去设置里面登录使用，你的手机会变砖!)
 
-[推荐SSR节点服务商-注册免费试用](https://www.ins66.com)
+[推荐SSR节点服务商-注册免费试用](https://ins66.com)
 
 【3】香港 apple id 账号：`quy3vp@163.com`(此账号没买`shadowrocket`)
 
