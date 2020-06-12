@@ -32,6 +32,6 @@
 
 -----广告分割线-----
 
-## [推荐SSR节点服务商-注册免费试用](https://www.ins66.com)
+## [推荐SSR节点服务商-注册免费试用](https://ins66.com)
 ## [推荐低价全新美区ID/shadowrocket购买](https://fk.333300.xyz)
 
