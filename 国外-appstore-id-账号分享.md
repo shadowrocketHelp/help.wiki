@@ -7,7 +7,7 @@
 ---
 2020-07-14更新（用完请退出账号！）
 
-【1】美区 apple id 账号：`lk4nn9f1@icloud.com`(此账号没买`shadowrocket`)
+【1】美区 apple id 账号：`lk4nn9f1@icloud.com`(此账已买`shadowrocket`)
 
 【1】美区 apple id 密码：`Aa112211`(用完麻烦退出)
 
