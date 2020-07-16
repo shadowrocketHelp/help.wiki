@@ -11,7 +11,7 @@
 
 【1】美区 apple id 密码：`Aa112211`(用完麻烦退出)
 
-[推荐低价全新美区ID/shadowrocket购买](https://fk.333300.xyz)
+[推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
 
 【2】美区 apple id 账号：`rj5bq369@icloud.com`(必须在蓝色 AppStore软件里面登录使用,已购小火箭)
 
@@ -28,5 +28,5 @@
 -----广告分割线-----
 
 ## [推荐SSR节点服务商-注册免费试用](https://sbvpn.xyz)
-## [推荐低价全新美区ID/shadowrocket购买](https://fk.333300.xyz)
+## [推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
 
