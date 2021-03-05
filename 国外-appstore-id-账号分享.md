@@ -17,7 +17,7 @@
 
 【2】美区 apple id 密码：`Aa112211`(如果去设置里面登录使用，你的手机会变砖!)
 
-[推荐SSR节点服务商-注册免费试用](https://sbvpn.xyz)
+[推荐SSR节点服务商-注册免费试用](https://sbxyz.xyz)
 
 ---
 
@@ -27,6 +27,6 @@
 
 -----广告分割线-----
 
-## [推荐SSR节点服务商-注册免费试用](https://sbvpn.xyz)
+## [推荐SSR节点服务商-注册免费试用](https://sbxyz.xyz)
 ## [推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
 
