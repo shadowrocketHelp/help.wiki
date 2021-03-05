@@ -22,7 +22,7 @@
 
 【1】[推荐注册购买节点购买点我](https://ins66.com)
 
-【2】[美国appleid购买点我](https://fk.333300.xyz)
+【2】[美国appleid购买点我](https://idmy.info)
 
 
 
