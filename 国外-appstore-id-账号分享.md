@@ -5,17 +5,17 @@
 国外 appstore id 账号分享，美国苹果账号分享，美国苹果账户注册，日本苹果账户分享
 
 ---
-2021-03-7更新（用完请退出账号！）
+2021-03更新（用完请退出账号！）
 
-【1】美区 apple id 账号：`pstd90@163.com`
+【1】美区 apple id 账号：`i7ehkk@163.com`
 
-【1】美区 apple id 密码：`Ad112211`(用完麻烦退出)
+【1】美区 apple id 密码：`Ax112211`(用完麻烦退出)
 
 [推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
 
-【2】美区 apple id 账号：`fmbg62@163.com`(必须在蓝色 AppStore软件里面登录使用,已购小火箭)
+【2】美区 apple id 账号：`kv8ovy@163.com`(必须在蓝色 AppStore软件里面登录使用,已购小火箭)
 
-【2】美区 apple id 密码：`Ad112211`(如果去设置里面登录使用，你的手机会变砖!)
+【2】美区 apple id 密码：`Ax112211`(如果去设置里面登录使用，你的手机会变砖!)
 
 [推荐SSR节点服务商-注册免费试用](https://sbxyz.xyz)
 
