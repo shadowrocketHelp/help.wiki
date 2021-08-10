@@ -11,6 +11,8 @@
 
 【1】美区 apple id 密码：`Ax112211`(用完麻烦退出)
 
+[推荐注册购买节点购买点我](https://00xyz.xyz)
+
 [推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
 
 【2】美区 apple id 账号：`kv8ovy@163.com`(必须在蓝色 AppStore软件里面登录使用,已购小火箭)
@@ -24,6 +26,7 @@
 可以下载`Potatso Lite`/`shadowrocket`小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
 
 -----广告分割线-----
+[推荐注册购买节点购买点我](https://00xyz.xyz)
 
 ## [推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
 
