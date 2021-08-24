@@ -13,7 +13,7 @@
 
 [推荐注册购买节点购买点我](https://00xyz.xyz)
 
-[推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
+[推荐低价全新美区ID/shadowrocket购买](https://apple02.com)
 
 【2】美区 apple id 账号：`kv8ovy@163.com`(必须在蓝色 AppStore软件里面登录使用,已购小火箭)
 
@@ -28,5 +28,5 @@
 -----广告分割线-----
 [推荐注册购买节点购买点我](https://00xyz.xyz)
 
-## [推荐低价全新美区ID/shadowrocket购买](https://idmy.info)
+## [推荐低价全新美区ID/shadowrocket购买](https://apple02.com)
 
