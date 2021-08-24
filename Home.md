@@ -22,7 +22,7 @@
 
 【1】[推荐注册购买节点购买点我](https://00xyz.xyz)
 
-【2】[美国appleid购买点我](https://idmy.info)
+【2】[美国appleid购买点我](https://apple02.com)
 
 
 
