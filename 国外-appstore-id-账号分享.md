@@ -9,9 +9,9 @@
 （用完请退出账号！）
 |  国家   | 账号  |密码  |是否已购Shadowrocket|更新时间|
 |  ----  | ----  |----  |----  |----  |
-| 美国  | ```bloomslotpbb@hotmail.com``` |```dD667799```|没有|2024年01月12日12点|
-| 美国  | ```courteneychalese@gmail.com``` |```ZGc65v51```|没有|2024年01月12日12点|
-| 美国  | ```hmvqyfbeqw@outlook.com``` |```OSu32r12```|没有|2024年01月12日12点|
+| 美国  | ```bloomslotpbb@hotmail.com``` |```dD667799```|没有|2024年01月13日10点|
+| 美国  | ```courteneychalese@gmail.com``` |```ANt33e14```|没有|2024年01月13日10点|
+| 美国  | ```hmvqyfbeqw@outlook.com``` |```EUc40t74```|没有|2024年01月12日12点|
 
 
 [推荐注册购买节点购买点我](https://00xyz.xyz)
