@@ -13,7 +13,7 @@
 | 美国  | [点击此处查看](https://id.chat444.com)|[点击此处查看](https://id.chat444.com)|是|2024年04月|
 
 
-[推荐注册购买节点购买点我](https://home.00xyz.xyz)
+[推荐注册购买节点购买点我](https://shadowrocket-app.gitbook.io/shadowrocket/all/buy)
 
 [推荐低价全新美区ID/shadowrocket购买](https://apple02.com)
 
@@ -24,7 +24,7 @@
 可以下载`Potatso Lite`/`shadowrocket`小火箭软件，请使用完毕务必退出账号，不然会导致自己icloud被锁，无法解开，手机变砖！
 
 
-[推荐注册购买节点购买点我](https://home.00xyz.xyz)
+[推荐注册购买节点购买点我](https://shadowrocket-app.gitbook.io/shadowrocket/all/buy)
 
 ## [推荐低价全新美区ID/shadowrocket购买](https://apple02.com)
 
