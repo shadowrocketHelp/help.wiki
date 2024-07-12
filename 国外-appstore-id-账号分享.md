@@ -9,8 +9,8 @@
 （用完请退出账号！）
 |  国家   | 账号  |密码  |是否已购Shadowrocket|更新时间|
 |  ----  | ----  |----  |----  |----  |
-| 美国  | [点击此处查看](https://id.chat444.com) |[点击此处查看](https://id.chat444.com)|是|2024年04月|
-| 美国  | [点击此处查看](https://id.chat444.com)|[点击此处查看](https://id.chat444.com)|是|2024年04月|
+| 美国  | [点击此处查看](https://id.chat444.com) |[点击此处查看](https://id.chat444.com)|是|2024年07月|
+| 美国  | [点击此处查看](https://id.chat444.com)|[点击此处查看](https://id.chat444.com)|是|2024年07月|
 
 
 [推荐注册购买节点购买点我](https://shadowrocket-app.gitbook.io/shadowrocket/all/buy)
